@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi primera web</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        #contador {
+            background-color: black;
+            border: 3px solid #333;
+            width: 100px;
+            height: 70px;
+            margin: 20px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            color: white;
+            text-shadow: 0 0 5px white,
+                         0 0 10px white,
+                         0 0 20px #00ccff;
+            box-shadow: 0 0 15px #00ccff;
+        }
+
+        .botones {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        #sumar {
+            background: linear-gradient(#ff5555, #c90000);
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 4px solid #8b0000;
+            box-shadow: 0 6px 0 #750000,
+                        0 8px 12px #555;
+            cursor: pointer;
+        }
+
+        #resetear {
+            background: linear-gradient(#55aaff, #0055cc);
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 4px solid #003b88;
+            box-shadow: 0 6px 0 #003366,
+                        0 8px 12px #555;
+            cursor: pointer;
+        }
+
+        #sumar:active, #resetear:active {
+            transform: translateY(5px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Hola mundo de la computación</h1>
+
+    <p>Esta es mi primera web.</p>
+    <p>Estoy aprendiendo a programar.</p>
+
+    <button onclick="alert('Bienvenido a mi primera web')">
+        Haz clic aquí
+    </button>
+
+    <div id="contador">0</div>
+
+    <div class="botones">
+        <button id="sumar" onclick="sumarNumero()"></button>
+
+        <button id="resetear" onclick="resetearNumero()"></button>
+    </div>
+
+    <script>
+        let numero = 0;
+
+        function sumarNumero() {
+            numero++;
+            document.getElementById("contador").innerHTML = numero;
+        }
+
+        function resetearNumero() {
+            numero = 0;
+            document.getElementById("contador").innerHTML = numero;
+        }
+    </script>
+    
+    :)
+    Hola, yo soy Facundo Camacho y me ando dedicando a la programacion y probablemente ballan muchos errores.
+    
+</body>
+</html>
